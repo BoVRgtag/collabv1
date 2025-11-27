@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Full Multi-DAW (Prototype)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Full Multi-DAW (Prototype)</h1>
+      <div class="controls-top">
+        Room: <input id="room-input" value="default" />
+        <button id="join-btn">Join</button>
+        <button id="play-btn">Play</button>
+        <button id="stop-btn">Stop</button>
+        BPM: <input id="bpm" type="number" min="60" max="200" value="120" />
+        <button id="save-btn">Save Project</button>
+        <input id="project-id" placeholder="project id" />
+        <button id="load-btn">Load</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="tracks">
+        <!-- tracks will be injected here -->
+      </section>
+
+      <aside id="right-panel">
+        <h3>Samples</h3>
+        <input type="file" id="sample-file" accept="audio/*" />
+        <button id="upload-sample">Upload Sample</button>
+        <div id="sample-list"></div>
+
+        <h3>Mixer</h3>
+        <div id="mixer"></div>
+
+        <h3>Peers</h3>
+        <div id="peers"></div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="https://unpkg.com/tone@latest/build/Tone.min.js"></script>
+  <script src="renderer.js"></script>
+</body>
+</html>

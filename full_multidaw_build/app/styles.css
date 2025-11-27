@@ -1,0 +1,15 @@
+body { font-family: -apple-system, 'Segoe UI', Roboto, Arial; margin:0; background:#0e0f12; color:#eee; }
+header { padding:12px; display:flex; align-items:center; justify-content:space-between; background:#121217; }
+.controls-top { display:flex; gap:8px; align-items:center; }
+main { display:flex; padding:12px; gap:12px; }
+#tracks { flex:1; display:flex; flex-direction:column; gap:12px; }
+.track { background:#141416; padding:8px; border-radius:8px; display:flex; gap:8px; align-items:center; }
+.steps { display:flex; gap:6px; }
+.step { width:28px; height:28px; border-radius:4px; display:flex; align-items:center; justify-content:center; cursor:pointer; background:#222; color:#ccc; }
+.step.on { background:#4caf50; color:#012; }
+#right-panel { width:320px; background:#121217; padding:8px; border-radius:8px; }
+#mixer { display:flex; gap:8px; flex-wrap:wrap; }
+.mixer-channel { width:70px; text-align:center; }
+input[type=range] { writing-mode: bt-lr; -webkit-appearance: slider-vertical; height:120px; }
+#sample-list { max-height:200px; overflow:auto; margin-top:8px; }
+#peers { margin-top:8px; }
